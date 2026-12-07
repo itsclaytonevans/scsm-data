@@ -1,9 +1,9 @@
 {
   "version": "1",
-  "last_run": "2026-12-07T16:10:14-05:00",
-  "last_result": "published",
-  "last_error": "",
-  "last_error_time": "2026-12-07T15:05:14-05:00",
+  "last_run": "2026-12-07T16:15:14-05:00",
+  "last_result": "error",
+  "last_error": "Address unavailable: https://api.github.com/repos/itsclaytonevans/scsm-data/contents/admits.txt?ref=main",
+  "last_error_time": "2026-12-07T16:15:14-05:00",
   "last_publish_time": "2026-12-07T16:10:14-05:00",
   "published": "0",
   "message_id": "1a252537772f3fb7",
