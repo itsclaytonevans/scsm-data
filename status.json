@@ -1,7 +1,7 @@
 {
   "version": "3",
-  "last_run": "2026-12-15T16:26:30-05:00",
-  "run": "refresh",
+  "last_run": "2026-12-15T17:33:59-05:00",
+  "run": "tick",
   "last_result": "error",
   "errors": [
     {
@@ -18,26 +18,26 @@
   "published": "290",
   "sources": {
     "Daily Attendance": {
-      "checked": "2026-12-15T16:26:30-05:00",
-      "subject": "Daily_Attendance_12/15/2026 4:25:08 PM",
-      "message_date": "2026-12-15T16:25:21-05:00",
+      "checked": "2026-12-15T17:33:59-05:00",
+      "subject": "Daily_Attendance_12/15/2026 5:30:06 PM",
+      "message_date": "2026-12-15T17:30:16-05:00",
       "from_date": "2026-12-15"
     },
     "Daily 4D": {
-      "checked": "2026-12-15T16:26:30-05:00",
+      "checked": "2026-12-15T17:33:59-05:00",
       "subject": "Daily_4D_12/5/2026 8:55:03 AM",
       "message_date": "2026-12-05T08:55:06-05:00"
     },
     "Daily Planetarium": {
-      "checked": "2026-12-15T16:26:30-05:00",
-      "subject": "Daily_Planetarium_12/15/2026 4:25:06 PM",
-      "message_date": "2026-12-15T16:25:07-05:00",
+      "checked": "2026-12-15T17:33:59-05:00",
+      "subject": "Daily_Planetarium_12/15/2026 5:30:06 PM",
+      "message_date": "2026-12-15T17:30:10-05:00",
       "from_date": "2026-12-15"
     },
     "Daily Composite Income": {
-      "checked": "2026-12-15T16:26:30-05:00",
-      "subject": "Daily_Composite_Income_12/15/2026 4:25:08 PM",
-      "message_date": "2026-12-15T16:25:17-05:00",
+      "checked": "2026-12-15T17:33:59-05:00",
+      "subject": "Daily_Composite_Income_12/15/2026 5:30:07 PM",
+      "message_date": "2026-12-15T17:30:23-05:00",
       "from_date": "2026-12-15"
     },
     "Monthly Attendance": {
