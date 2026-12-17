@@ -1,93 +1,37 @@
 {
   "version": "3",
-  "last_run": "2026-12-17T16:45:47-05:00",
+  "last_run": "2026-12-17T16:49:44-05:00",
   "run": "refresh",
-  "last_result": "error",
-  "errors": [
-    {
-      "where": "data_monthly_01jul_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_02aug_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_03sep_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_04oct_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_05nov_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_06dec_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_07jan_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_08feb_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_09mar_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_10apr_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    },
-    {
-      "where": "data_monthly_11may_revenue_planetarium.txt",
-      "problem": "unreadable value \"[Coming Soon] \", kept last value",
-      "since": "2026-12-17T16:45:47-05:00"
-    }
-  ],
+  "last_result": "ok",
+  "errors": [],
   "published": "414",
   "sources": {
     "Daily Attendance": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Daily_Attendance_12/17/2026 4:45:04 PM",
       "message_date": "2026-12-17T16:45:20-05:00",
       "from_date": "2026-12-17"
     },
     "Daily 4D": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Daily_4D_12/17/2026 4:45:03 PM",
       "message_date": "2026-12-17T16:45:14-05:00",
       "from_date": "2026-12-17"
     },
     "Daily Planetarium": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Daily_Planetarium_12/17/2026 4:45:03 PM",
       "message_date": "2026-12-17T16:45:04-05:00",
       "from_date": "2026-12-17"
     },
     "Daily Composite Income": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Daily_Composite_Income_12/17/2026 4:45:04 PM",
       "message_date": "2026-12-17T16:45:17-05:00",
       "from_date": "2026-12-17"
     },
     "Monthly Attendance": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "months": {
         "01Jul": "2026-12-17T01:00:51-05:00",
         "02Aug": "2026-12-17T01:00:54-05:00",
@@ -104,7 +48,7 @@
       }
     },
     "Monthly Composite Income": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "months": {
         "01Jul": "2026-12-17T01:01:16-05:00",
         "02Aug": "2026-12-17T01:01:18-05:00",
@@ -121,37 +65,37 @@
       }
     },
     "Yearly Attendance": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Yearly_Attendance_12/17/2026 1:00:02 AM",
       "message_date": "2026-12-17T01:00:11-05:00",
       "from_date": "2026-07-01"
     },
     "Yearly 4D": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Yearly_4D_12/17/2026 1:00:04 AM",
       "message_date": "2026-12-17T01:00:13-05:00",
       "from_date": "2026-07-01"
     },
     "Yearly Planetarium": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Yearly_Planetarium_12/17/2026 1:00:05 AM",
       "message_date": "2026-12-17T01:00:17-05:00",
       "from_date": "2026-07-01"
     },
     "Yearly Composite Income": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Yearly_Composite_Income_12/17/2026 1:00:02 AM",
       "message_date": "2026-12-17T01:00:08-05:00",
       "from_date": "2026-07-01"
     },
     "Daily Non-Adm Composite Income": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Daily_Non-Adm_Composite_Income_12/17/2026 4:45:03 PM",
       "message_date": "2026-12-17T16:45:14-05:00",
       "from_date": "2026-12-17"
     },
     "Monthly Non-Adm Composite Income": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "months": {
         "01Jul": "2026-12-17T16:03:58-05:00",
         "02Aug": "2026-12-17T16:14:27-05:00",
@@ -168,7 +112,7 @@
       }
     },
     "Yearly Non-Adm Composite Income": {
-      "checked": "2026-12-17T16:45:47-05:00",
+      "checked": "2026-12-17T16:49:44-05:00",
       "subject": "Yearly_Non-Adm_Composite_Income_12/17/2026 4:03:49 PM",
       "message_date": "2026-12-17T16:04:04-05:00",
       "from_date": "2026-07-01"
