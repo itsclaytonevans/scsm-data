@@ -1,37 +1,37 @@
 {
   "version": "3",
-  "last_run": "2026-12-17T12:31:07-05:00",
+  "last_run": "2026-12-17T12:32:33-05:00",
   "run": "refresh",
   "last_result": "ok",
   "errors": [],
   "published": "347",
   "sources": {
     "Daily Attendance": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Daily_Attendance_12/17/2026 12:30:09 PM",
       "message_date": "2026-12-17T12:30:10-05:00",
       "from_date": "2026-12-17"
     },
     "Daily 4D": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Daily_4D_12/17/2026 12:30:09 PM",
       "message_date": "2026-12-17T12:30:10-05:00",
       "from_date": "2026-12-17"
     },
     "Daily Planetarium": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Daily_Planetarium_12/17/2026 12:30:09 PM",
       "message_date": "2026-12-17T12:30:12-05:00",
       "from_date": "2026-12-17"
     },
     "Daily Composite Income": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Daily_Composite_Income_12/17/2026 12:30:09 PM",
       "message_date": "2026-12-17T12:30:12-05:00",
       "from_date": "2026-12-17"
     },
     "Monthly Attendance": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "months": {
         "01Jul": "2026-12-17T01:00:51-05:00",
         "02Aug": "2026-12-17T01:00:54-05:00",
@@ -48,7 +48,7 @@
       }
     },
     "Monthly Composite Income": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "months": {
         "01Jul": "2026-12-17T01:01:16-05:00",
         "02Aug": "2026-12-17T01:01:18-05:00",
@@ -65,25 +65,25 @@
       }
     },
     "Yearly Attendance": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Yearly_Attendance_12/17/2026 1:00:02 AM",
       "message_date": "2026-12-17T01:00:11-05:00",
       "from_date": "2026-07-01"
     },
     "Yearly 4D": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Yearly_4D_12/17/2026 1:00:04 AM",
       "message_date": "2026-12-17T01:00:13-05:00",
       "from_date": "2026-07-01"
     },
     "Yearly Planetarium": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Yearly_Planetarium_12/17/2026 1:00:05 AM",
       "message_date": "2026-12-17T01:00:17-05:00",
       "from_date": "2026-07-01"
     },
     "Yearly Composite Income": {
-      "checked": "2026-12-17T12:31:07-05:00",
+      "checked": "2026-12-17T12:32:33-05:00",
       "subject": "Yearly_Composite_Income_12/17/2026 1:00:02 AM",
       "message_date": "2026-12-17T01:00:08-05:00",
       "from_date": "2026-07-01"
