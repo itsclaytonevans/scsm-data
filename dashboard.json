@@ -1,6 +1,6 @@
 {
- "scsm_daily_4d": "0",
- "scsm_daily_admits": "112",
+ "scsm_daily_4d": "5",
+ "scsm_daily_admits": "114",
  "scsm_daily_groups": "0",
  "scsm_daily_planetarium": "0",
  "scsm_daily_revenue": "$1,070.00",
@@ -157,5 +157,5 @@
  "scsm_yearly_revenue_rentals": "$187,754.63",
  "scsm_yearly_revenue_retail": "$240,469.58",
  "scsm_yearly_schools": "12,495",
- "updated": "2026-12-18T10:38:56-05:00"
+ "updated": "2026-12-18T11:08:58-05:00"
 }
