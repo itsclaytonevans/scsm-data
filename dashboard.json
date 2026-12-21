@@ -3,11 +3,11 @@
  "scsm_daily_admits": "206",
  "scsm_daily_groups": "0",
  "scsm_daily_planetarium": "118",
- "scsm_daily_revenue": "$6,470.82",
+ "scsm_daily_revenue": "$6,570.82",
  "scsm_daily_revenue_4d": "[Coming Soon]",
  "scsm_daily_revenue_admission": "$0.00",
  "scsm_daily_revenue_admissionsmembership": "$364.00",
- "scsm_daily_revenue_membership": "$514.00",
+ "scsm_daily_revenue_membership": "$614.00",
  "scsm_daily_revenue_planetarium": "[Coming Soon]",
  "scsm_daily_revenue_rentals": "$0.00",
  "scsm_daily_revenue_retail": "$3,064.82",
@@ -157,5 +157,5 @@
  "scsm_yearly_revenue_rentals": "$187,754.63",
  "scsm_yearly_revenue_retail": "$258,067.60",
  "scsm_yearly_schools": "11,634",
- "updated": "2026-12-20T20:38:57-05:00"
+ "updated": "2026-12-20T21:08:56-05:00"
 }
