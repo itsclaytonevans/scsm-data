@@ -1,33 +1,33 @@
 {
   "version": "4",
-  "last_run": "2026-12-27T09:08:55-05:00",
+  "last_run": "2026-12-27T10:08:55-05:00",
   "run": "tick",
   "last_result": "ok",
   "errors": [],
   "published": "0",
   "sources": {
     "Daily Attendance": {
-      "checked": "2026-12-27T09:08:55-05:00",
-      "subject": "Daily_Attendance_12/27/2026 9:05:05 AM",
-      "message_date": "2026-12-27T09:05:09-05:00",
+      "checked": "2026-12-27T10:08:55-05:00",
+      "subject": "Daily_Attendance_12/27/2026 10:05:05 AM",
+      "message_date": "2026-12-27T10:05:05-05:00",
       "from_date": "2026-12-27"
     },
     "Daily 4D": {
-      "checked": "2026-12-27T09:08:55-05:00",
-      "subject": "Daily_4D_12/27/2026 9:05:05 AM",
-      "message_date": "2026-12-27T09:05:06-05:00",
+      "checked": "2026-12-27T10:08:55-05:00",
+      "subject": "Daily_4D_12/27/2026 10:05:05 AM",
+      "message_date": "2026-12-27T10:05:06-05:00",
       "from_date": "2026-12-27"
     },
     "Daily Planetarium": {
-      "checked": "2026-12-27T09:08:55-05:00",
-      "subject": "Daily_Planetarium_12/27/2026 9:05:05 AM",
-      "message_date": "2026-12-27T09:05:06-05:00",
+      "checked": "2026-12-27T10:08:55-05:00",
+      "subject": "Daily_Planetarium_12/27/2026 10:05:05 AM",
+      "message_date": "2026-12-27T10:05:08-05:00",
       "from_date": "2026-12-27"
     },
     "Daily Composite Income": {
-      "checked": "2026-12-27T09:08:55-05:00",
-      "subject": "Daily_Composite_Income_12/27/2026 9:05:05 AM",
-      "message_date": "2026-12-27T09:05:07-05:00",
+      "checked": "2026-12-27T10:08:55-05:00",
+      "subject": "Daily_Composite_Income_12/27/2026 10:05:05 AM",
+      "message_date": "2026-12-27T10:05:11-05:00",
       "from_date": "2026-12-27"
     },
     "Monthly Attendance": {
@@ -89,9 +89,9 @@
       "from_date": "2026-07-01"
     },
     "Daily Non-Adm Composite Income": {
-      "checked": "2026-12-27T09:08:55-05:00",
-      "subject": "Daily_Non-Adm_Composite_Income_12/27/2026 9:05:05 AM",
-      "message_date": "2026-12-27T09:05:07-05:00",
+      "checked": "2026-12-27T10:08:55-05:00",
+      "subject": "Daily_Non-Adm_Composite_Income_12/27/2026 10:05:05 AM",
+      "message_date": "2026-12-27T10:05:09-05:00",
       "from_date": "2026-12-27"
     },
     "Monthly Non-Adm Composite Income": {
