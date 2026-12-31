@@ -1,17 +1,17 @@
 {
- "scsm_daily_4d": "0",
- "scsm_daily_admits": "54",
- "scsm_daily_groups": "0",
+ "scsm_daily_4d": "46",
+ "scsm_daily_admits": "123",
+ "scsm_daily_groups": "15",
  "scsm_daily_planetarium": "0",
- "scsm_daily_revenue": "$996.10",
+ "scsm_daily_revenue": "$1,582.90",
  "scsm_daily_revenue_4d": "[Coming Soon]",
  "scsm_daily_revenue_admission": "$0.00",
  "scsm_daily_revenue_admissionsmembership": "$163.00",
  "scsm_daily_revenue_membership": "$163.00",
  "scsm_daily_revenue_planetarium": "[Coming Soon]",
  "scsm_daily_revenue_rentals": "$0.00",
- "scsm_daily_revenue_retail": "$84.10",
- "scsm_daily_schools": "6",
+ "scsm_daily_revenue_retail": "$134.90",
+ "scsm_daily_schools": "17",
  "scsm_monthly_01jul_admits": "9,883",
  "scsm_monthly_01jul_groups": "1,059",
  "scsm_monthly_01jul_revenue": "$235,338.69",
@@ -157,5 +157,5 @@
  "scsm_yearly_revenue_rentals": "$197,272.63",
  "scsm_yearly_revenue_retail": "$289,344.94",
  "scsm_yearly_schools": "12,502",
- "updated": "2026-12-31T10:38:56-05:00"
+ "updated": "2026-12-31T11:09:03-05:00"
 }
